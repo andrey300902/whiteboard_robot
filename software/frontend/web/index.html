@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whiteboard Bot Controller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 Рисуем с роботом!</h1>
+        
+        <div class="controls">
+            <div class="connection-panel">
+                <h3>Подключение</h3>
+                <input type="text" id="serverUrl" placeholder="ws://localhost:8765" value="ws://localhost:8765">
+                <button id="connectBtn">Подключиться</button>
+                <span id="connectionStatus">❌ Не подключено</span>
+            </div>
+
+            <div class="tools-panel">
+                <h3>Инструменты</h3>
+                <button id="clearBtn">Очистить холст</button>
+                <button id="sendBtn" disabled>Отправить роботу</button>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="drawingCanvas" width="800" height="600"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

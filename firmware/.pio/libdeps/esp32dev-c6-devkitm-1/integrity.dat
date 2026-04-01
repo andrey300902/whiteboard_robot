@@ -1,0 +1,4 @@
+simplefoc/SimpleFOCDrivers@^1.0.9
+simplefoc/SimpleDCMotor@^1.0.3
+links2004/WebSockets@^2.4.1
+bblanchon/ArduinoJson@^7.3.1
